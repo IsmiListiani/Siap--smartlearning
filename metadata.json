@@ -1,0 +1,6 @@
+{
+  "name": "SIAP! – Smart Learning for Future",
+  "description": "Aplikasi edukasi interaktif untuk remaja tentang kesiapan diri, kesehatan fisik dan mental, kematangan emosional, literasi keuangan, komunikasi sehat, dan pengenalan kehidupan berkeluarga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
